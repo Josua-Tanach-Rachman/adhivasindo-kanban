@@ -1,0 +1,13 @@
+/* For information on how to create your own theme, please refer to:
+http://ionicframework.com/docs/theming/ */
+
+.hover-underline {
+  color: #60a5fa;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.hover-underline:hover {
+  text-decoration: underline;
+}
